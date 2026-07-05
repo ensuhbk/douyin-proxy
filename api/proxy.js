@@ -2,6 +2,7 @@
 // 部署路径: api/proxy.js
 
 const crypto = require('crypto');
+const { Buffer } = require('buffer');
 
 // === X-Bogus 签名实现 (port from x-bogus.js) ===
 const _0x377d66 = "Dkdpgh4ZKsQB80/Mfvw36XI1R25-WUAlEi7NLboqYTOPuzmFjJnryx9HVGcaStCe=";
